@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stress Quiz | Mental Health Awareness</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Mental Health Awareness</h1>
+  <p>SDG 3: Good Health and Well-being</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="info.html">Learn</a>
+  <a href="quiz.html" class="active">Stress Quiz</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<div class="container main-content">
+  <h2>Stress Awareness Quiz</h2>
+  <p>Answer the 5 questions below to check your current stress levels.</p>
+
+  <form id="stressQuiz">
+    <div class="card">
+      <p><strong>1. I feel overwhelmed by my studies.</strong></p>
+      <input type="radio" id="q1a" name="q1" value="0"> <label for="q1a">Rarely</label><br>
+      <input type="radio" id="q1b" name="q1" value="1"> <label for="q1b">Sometimes</label><br>
+      <input type="radio" id="q1c" name="q1" value="2"> <label for="q1c">Often</label>
+    </div>
+
+    <div class="card">
+      <p><strong>2. I have trouble sleeping because of stress.</strong></p>
+      <input type="radio" id="q2a" name="q2" value="0"> <label for="q2a">Rarely</label><br>
+      <input type="radio" id="q2b" name="q2" value="1"> <label for="q2b">Sometimes</label><br>
+      <input type="radio" id="q2c" name="q2" value="2"> <label for="q2c">Often</label>
+    </div>
+
+    <div class="card">
+      <p><strong>3. I find it hard to stay focused on my tasks.</strong></p>
+      <input type="radio" id="q3a" name="q3" value="0"> <label for="q3a">Rarely</label><br>
+      <input type="radio" id="q3b" name="q3" value="1"> <label for="q3b">Sometimes</label><br>
+      <input type="radio" id="q3c" name="q3" value="2"> <label for="q3c">Often</label>
+    </div>
+
+    <div class="card">
+      <p><strong>4. I feel nervous or worried about deadlines.</strong></p>
+      <input type="radio" id="q4a" name="q4" value="0"> <label for="q4a">Rarely</label><br>
+      <input type="radio" id="q4b" name="q4" value="1"> <label for="q4b">Sometimes</label><br>
+      <input type="radio" id="q4c" name="q4" value="2"> <label for="q4c">Often</label>
+    </div>
+
+    <div class="card">
+      <p><strong>5. I take healthy breaks or ask for help when needed.</strong></p>
+      <input type="radio" id="q5a" name="q5" value="2"> <label for="q5a">Rarely</label><br>
+      <input type="radio" id="q5b" name="q5" value="1"> <label for="q5b">Sometimes</label><br>
+      <input type="radio" id="q5c" name="q5" value="0"> <label for="q5c">Often</label>
+    </div>
+
+    <button type="button" class="button" onclick="calculateResult()">Submit Quiz</button>
+  </form>
+
+  <div id="quizResult" class="result">
+    <h3 id="resultTitle"></h3>
+    <p id="resultText"></p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>CSIS1013 Internet Applications Project &bull; Group 1 &bull; SDG 3</p>
+</div>
+
+</body>
+</html>
